@@ -454,3 +454,52 @@ body.has-tabs #app { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
 .jar-label { z-index: 2; }
 .jar-shine { z-index: 1; opacity: .8; }
 .shake-hint { margin: 2px 0 0; font-size: 15px; }
+
+/* ---------- Bảng ghép âm ---------- */
+:root { --tone0: #f9c9dc; --tone1: #f07b2e; --tone2: #69d86a; --tone3: #5cc2ee; --tone4: #f3cdb0; --tone5: #a9b9dc; --ph-ink: #1f4e8c; }
+.ph-menu { background: linear-gradient(135deg, #fff, #fde9f1); }
+.ph-pick { display: flex; flex-direction: column; gap: 8px; }
+.ph-onsets { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; width: 100%; }
+.ph-on { width: 100%; min-width: 0; padding: 0; aspect-ratio: 1; border-radius: 50%; background: #fff3d6; border: 4px solid #e9d3a8; font-size: 30px; font-weight: 800; color: var(--red); box-shadow: var(--shadow); }
+.ph-on:active { transform: translateY(3px); }
+.ph-board { display: flex; flex-direction: column; gap: 10px; }
+.ph-head { display: flex; align-items: center; gap: 12px; }
+.ph-head p { margin: 0; font-size: 16px; color: var(--muted); }
+.ph-big-onset { flex: none; width: 84px; height: 104px; border-radius: 50%; background: #fbf0d0; border: 3px solid #e2c98f; font-size: 52px; font-weight: 800; color: var(--red); box-shadow: var(--shadow); }
+.ph-legend { display: flex; gap: 4px; flex-wrap: wrap; }
+.ph-legend span { font-size: 13px; padding: 2px 8px; border-radius: 8px; color: var(--ph-ink); font-weight: 700; }
+.ph-tree { position: relative; padding-left: 14px; border-left: 4px solid #e2c98f; margin-left: 38px; }
+.ph-rows { display: flex; flex-direction: column; gap: 8px; }
+.ph-row { position: relative; display: grid; grid-template-columns: 36px 12px repeat(6, minmax(0, 1fr)) 30px; gap: 3px; align-items: center; }
+.ph-row::before { content: ""; position: absolute; left: -18px; top: 50%; width: 14px; height: 3px; background: #e2c98f; }
+.ph-vowel { height: 44px; border-radius: 8px; background: #fde24b; font-size: 24px; font-weight: 800; color: var(--ph-ink); padding: 0; }
+.ph-arrow { color: var(--red); font-weight: 800; font-size: 14px; text-align: center; }
+.ph-cell { height: 44px; border-radius: 6px; font-size: 19px; font-weight: 800; color: var(--ph-ink); padding: 0; box-shadow: 0 3px 0 rgba(0,0,0,.08); transition: transform .12s; }
+.ph-cell:active, .ph-cell.playing { transform: scale(1.15); outline: 3px solid var(--orange); z-index: 1; }
+.ph-row-spk { width: 30px; height: 30px; border-radius: 50%; background: var(--yellow); font-size: 15px; padding: 0; }
+.t0 { background: var(--tone0); } .t1 { background: var(--tone1); } .t2 { background: var(--tone2); }
+.t3 { background: var(--tone3); } .t4 { background: var(--tone4); } .t5 { background: var(--tone5); }
+.ph-legend .t1 { color: #fff; }
+/* Thẻ học một tiếng */
+.ph-modal { position: fixed; inset: 0; z-index: 40; background: rgba(61,44,30,.45); display: flex; align-items: center; justify-content: center; padding: 16px; }
+.ph-card { position: relative; width: 100%; max-width: 460px; background: linear-gradient(#fff9ec, #fff); border-radius: 28px; padding: 18px 16px 16px; display: flex; flex-direction: column; align-items: center; gap: 12px; animation: pop .3s; }
+.ph-close { position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; border-radius: 50%; background: #f1e6d6; font-size: 18px; }
+.ph-word { font-size: 30px; font-weight: 800; background: #fff; border: 2px solid #e6d8c3; border-radius: 12px; padding: 0 22px; }
+.ph-split { display: flex; align-items: center; gap: 10px; }
+.ph-part { min-width: 84px; height: 110px; display: grid; place-items: center; padding: 0 12px; background: #fff; border-radius: 16px; border: 3px solid #e6d8c3; font-size: 72px; font-weight: 800; transition: all .15s; }
+.ph-part.on { color: var(--red); }
+.ph-part.rh { color: var(--ink); }
+.ph-part.lit { transform: scale(1.1); border-color: var(--orange); background: #fff4c2; }
+.ph-pic { font-size: 84px; margin-left: 6px; }
+.ph-on { font-size: clamp(20px, 6.5vw, 30px); }
+.ph-cell.len3 { font-size: 15px; letter-spacing: -0.5px; }
+.ph-cell.len4 { font-size: 12.5px; letter-spacing: -0.6px; }
+.ph-tree { margin-left: 22px; padding-left: 10px; }
+.ph-row { grid-template-columns: 40px repeat(6, minmax(0, 1fr)); gap: 3px; }
+.ph-row::before { left: -14px; width: 10px; }
+.ph-vowel { position: relative; }
+.ph-vowel small { position: absolute; right: -4px; top: -6px; font-size: 11px; }
+.ph-vowel.playing { outline: 3px solid var(--orange); }
+.ph-big-onset { width: 76px; height: 94px; }
+.ph-big-onset.len2 { font-size: 38px; }
+.ph-big-onset.len3 { font-size: 28px; }

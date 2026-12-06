@@ -185,7 +185,7 @@ const VN = (() => {
     return text.split(/\s+/).map((s) => s.replace(/[.,!?;:]/g, "")).filter(Boolean);
   }
 
-  return { numberToWords, analyzeSyllable, spellSteps, spellPlan, stripTones, normalize, evaluate, syllables, TONE_NAMES };
+  return { TONE_TABLE, numberToWords, analyzeSyllable, spellSteps, spellPlan, stripTones, normalize, evaluate, syllables, TONE_NAMES };
 })();
 
 if (typeof module !== "undefined") module.exports = VN;
