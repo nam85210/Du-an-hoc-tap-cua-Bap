@@ -2,7 +2,7 @@
 //  GIAO DIỆN ỨNG DỤNG "BẮP HỌC VUI"
 // =============================================================
 
-const APP_VERSION = "15 · luôn cảm biến lắc"; // tăng số này mỗi lần cập nhật
+const APP_VERSION = "16 · bảng ghép âm"; // tăng số này mỗi lần cập nhật
 const $app = document.getElementById("app");
 const h = (html) => { const t = document.createElement("template"); t.innerHTML = html.trim(); return t.content.firstElementChild; };
 const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
@@ -367,6 +367,10 @@ routes.vietMenu = () => {
   const abc = h(`<button class="menu-item"><span class="emoji">🔠</span>
     <span class="mi-text"><b>Bảng chữ cái</b><small>Nghe và đọc 29 chữ cái</small></span><span class="arrow">›</span></button>`);
   abc.onclick = () => { Sfx.tap(); go("alphabet"); };
+  const ghep = h(`<button class="menu-item ph-menu"><span class="emoji">🧩</span>
+    <span class="mi-text"><b>Bảng ghép âm</b><small>c + a → ca cá cà cả cã cạ</small></span><span class="arrow">›</span></button>`);
+  ghep.onclick = () => { Sfx.tap(); go("ghepAm"); };
+  wrap.appendChild(ghep);
   wrap.appendChild(abc);
   VIET_MENU.forEach((g) => {
     wrap.appendChild(h(`<h2 class="group-title">${g.icon} ${g.group}</h2>`));
