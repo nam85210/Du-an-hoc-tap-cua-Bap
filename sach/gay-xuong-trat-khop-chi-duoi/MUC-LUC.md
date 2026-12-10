@@ -1,0 +1,328 @@
+# Chẩn đoán và điều trị gãy xương, trật khớp chi dưới – ĐH Y Hà Nội (giáo trình sau đại học), NXB Y học 2022
+
+Chủ biên: GS.TS. Trần Trung Dũng. File PDF 277 trang, đã OCR vào `ocr/`.
+
+**Quy ước trích dẫn:** Trang sách = Trang PDF + 1.
+
+| # | Bài | Tác giả | Trang sách | Trang PDF |
+|---|---|---|---|---|
+| 1 | Gãy xương chậu | Đào Xuân Thành, Vũ Trường Thịnh | 7–30 | 6–29 |
+| 2 | Gãy ổ cối xương chậu | Đào Xuân Thành, Nguyễn Huy Phương | 31–46 | 30–45 |
+| 3 | Trật khớp háng | Đào Xuân Thành, Nguyễn Huy Phương | 47–60 | 46–59 |
+| 4 | Gãy chỏm và cổ xương đùi | Trần Trung Dũng, Nguyễn Mộc Sơn | 61–85 | 60–84 |
+| 5 | Gãy liên mấu chuyển xương đùi | Trần Trung Dũng, Đặng Hoàng Giang | 86–101 | 85–100 |
+| 6 | Gãy dưới mấu chuyển xương đùi | Trần Trung Dũng, Đặng Hoàng Giang | 102–115 | 101–114 |
+| 7 | Gãy thân xương đùi | Đinh Ngọc Sơn, Vũ Trường Thịnh | 116–137 | 115–136 |
+| 8 | Gãy đầu dưới xương đùi | Dương Đình Toàn, Vũ Trường Thịnh | 138–157 | 137–156 |
+| 9 | Gãy xương bánh chè | Đỗ Văn Minh, Phạm Trung Hiếu | 158–165 | 157–164 |
+| 10 | Trật khớp gối | Đỗ Văn Minh, Vũ Tú Nam | 166–173 | 165–172 |
+| 11 | Gãy mâm chày | Đỗ Văn Minh, Hoàng Minh Thắng | 174–184 | 173–183 |
+| 12 | Gãy thân hai xương cẳng chân | Phùng Ngọc Hòa, Nguyễn Mộc Sơn | 185–200 | 184–199 |
+| 13 | Gãy mắt cá chân | Trần Trung Dũng, Hoàng Minh Thắng | 201–213 | 200–212 |
+| 14 | Gãy xương sên | Đinh Ngọc Sơn, Vũ Tú Nam | 214–228 | 213–227 |
+| 15 | Gãy xương gót | Đinh Ngọc Sơn, Nguyễn Trung Tuyến, Vũ Tú Nam | 229–242 | 228–241 |
+| 16 | Chấn thương khối bàn chân giữa | Phùng Ngọc Hòa, Nguyễn Trung Tuyến, Phạm Trung Hiếu | 243–259 | 242–258 |
+| 17 | Chấn thương khối bàn chân trước | Trần Trung Dũng, Phạm Trung Hiếu | 260–278 | 259–277 |
+
+## Chỉ mục tiểu mục (trang sách)
+
+- [Bài 1] 1. ĐẠI CƯƠNG — tr. 7
+- [Bài 1] 1.1. Dịch tễ — tr. 7
+- [Bài 1] 1.2. Giải phẫu ứng dụng — tr. 7
+- [Bài 1] 1.3. Cơ chế tốn thương — tr. 11
+- [Bài 1] 1.4. Giải phẫu bệnh — tr. 12
+- [Bài 1] 2.1. Triệu chứng lâm sàng — tr. 14
+- [Bài 1] 2.2. Chẩn đoán hình ảnh — tr. 16
+- [Bài 1] 3.1. Theo © giải phẫu — tr. 19
+- [Bài 1] 3.2. Theo thương tổn chức năng (Donald D.Trunkey) — tr. 19
+- [Bài 1] 3.3. Phân loại gãy xương chậu theo AO — tr. 19
+- [Bài 1] 3.4. Phân loại theo Young and Burgess — tr. 20
+- [Bài 1] 4.1. Cấp cứu, hổi sức bệnh nhân gãy khung chậu — tr. 21
+- [Bài 1] 4.2. Điều trị bảo tốn — tr. 22
+- [Bài 1] 4.3. Điều trị phẫu thuật — tr. 23
+- [Bài 1] 5. BIÊỀN CHỨNG — tr. 26
+- [Bài 1] 5.1. Biến chứng toàn thân — tr. 26
+- [Bài 1] 5.2. Biến chứng tại chỗ — tr. 26
+- [Bài 1] 6.1. Đại cương — tr. 26
+- [Bài 1] 6.2. Chỉ định phẫu thuật — tr. 26
+- [Bài 1] 6.3. Kỹ thuật mổ — tr. 26
+- [Bài 1] 6.4. Biến chứng — tr. 28
+- [Bài 1] 7. KÉT LUẬN — tr. 28
+- [Bài 1] 8. Các phương pháp điều trị bảo tồn gãy khung chậu, ngoại TRỪ: — tr. 29
+- [Bài 1] 10. Chỉ định phẫu thuật gãy khung chậu, chọn câu SAI: — tr. 29
+- [Bài 2] 1.1. Dịch tễ — tr. 31
+- [Bài 2] 1.2. Giải phẫu ứng dụng — tr. 31
+- [Bài 2] 1.3. Cơ chế tốn thương — tr. 34
+- [Bài 2] 2.1. Triệu chứng lâm sàng — tr. 35
+- [Bài 2] 2.2. Chẩn đoán hình ảnh — tr. 36
+- [Bài 2] 3.1. Hệ thống phân loại theo Letounel và Judet — tr. 36
+- [Bài 2] 3.2. Phần loại theo AO — tr. 37
+- [Bài 2] 4. ĐIÊU TRỊ — tr. 40
+- [Bài 2] 4.1. Nguyên tắc điều trị — tr. 40
+- [Bài 2] 4.2. Điều trị bảo tồn — tr. 41
+- [Bài 2] 5.1. Biến chứng sớm — tr. 44
+- [Bài 2] 5.2. Biến chứng muộn — tr. 45
+- [Bài 2] 12. Câu 2. Trình bày triệu chứng, chẩn đoán gãy ổ cối xương chậu? — tr. 45
+- [Bài 2] 13. Câu 3. Trình bày các cách phân loại gãy ổ cối xương chậu? — tr. 45
+- [Bài 3] 1. ĐẠI CƯƠNG __ — tr. 47
+- [Bài 3] 1.1. Định nghĩa — tr. 47
+- [Bài 3] 1.2. Dịch tế — tr. 47
+- [Bài 3] 1.3. Giải phẫu ứng dụng — tr. 48
+- [Bài 3] 1.4. Cơ chế tổn thương — tr. 49
+- [Bài 3] 2. CHĂN ĐOÁN — tr. 50
+- [Bài 3] 2.1. Triệu chứng lâm sàng — tr. 50
+- [Bài 3] 2.2. Chẩn đoán hình ảnh — tr. 51
+- [Bài 3] 3.1. Phân loại theo kiểu trật khớp — tr. 52
+- [Bài 3] 3.2. Phân độ trật khớp háng dựa vào độ vững của khớp háng — tr. 52
+- [Bài 3] 3.3. Phân độ trật khớp háng theo Thompson và Epstein — tr. 52
+- [Bài 3] 4. ĐIỀU TRỊ — — tr. 53
+- [Bài 3] 4.1. Nguyên tắc điều trị — tr. 53
+- [Bài 3] 4.2. Điều trị bảo tổn — tr. 54
+- [Bài 3] 2. Phương pháp — tr. 54
+- [Bài 3] 4.3. Điều trị phẫu thuật — tr. 57
+- [Bài 3] 4.4. Điều trị trật khớp háng trung tâm — tr. 58
+- [Bài 3] 5. BIÉN CHỨNG — tr. 58
+- [Bài 3] 5.2. Thoái hóa khớp — tr. 58
+- [Bài 3] 5.4. Trật khớp háng tái phát — tr. 58
+- [Bài 3] 5.6. Gãy cổ xương đùi và gãy xương chậu — tr. 59
+- [Bài 3] 5.7. Cốt hóa xương lạc chỗ — tr. 59
+- [Bài 3] 5.8. Tắc mạch — tr. 59
+- [Bài 3] 5. Câu 5, Trình bày các kỹ thuật nắn trật khớp háng? — tr. 59
+- [Bài 3] 6. Câu 6. Cơ chế chãn thương trong trật khớp háng thường là: — tr. 59
+- [Bài 3] 8. Câu 8. Các ý sau đây là đúng về trật khớp háng, TRỪ: — tr. 60
+- [Bài 3] 9. Câu 9. Các biến chứng hay gặp sau trật khớp háng, TRỪ: — tr. 60
+- [Bài 4] 2. Trình bày được chẩn đoán, phản loại gãy cổ và chỏm xương đùi — tr. 61
+- [Bài 4] 1.1. Định nghĩa — tr. 61
+- [Bài 4] 1.2. Dịch tễ — tr. 61
+- [Bài 4] 1.3. Giải phẫu ứng dụng — tr. 62
+- [Bài 4] 1.4. Cơ chế tổn thương — tr. 64
+- [Bài 4] 1.5. Sinh lý bệnh — tr. 65
+- [Bài 4] 2. CHÁN ĐUÁN __ — tr. 66
+- [Bài 4] 2.1. Triệu chứng gãy chỏm xương đùi — tr. 66
+- [Bài 4] 2.2. Gãy cổ xương đùi — tr. 67
+- [Bài 4] 2.3. Tóm tắt chẩn đoán — tr. 69
+- [Bài 4] 3.1. Phân loại gãy chóm xương đùi — tr. 69
+- [Bài 4] 3.2. Phân loại gãy cổ xương đùi — tr. 72
+- [Bài 4] 4.1. Điều trị gãy chỏm xương đùi — tr. 73
+- [Bài 4] 4.2. Điều trị gãy cổ xương đùi — tr. 75
+- [Bài 4] 4.3. Một số quy trình kỹ thuật phẫu thuật — tr. 79
+- [Bài 4] 4.5. Biến chứng sau mổ — tr. 82
+- [Bài 4] 9. Gãy cổ xương đùi ở người trẻ ưư tiên chọn phương pháp phẫu thuật: — tr. 84
+- [Bài 4] 10. Phân độ hay dùng trong gãy chỏm xương đùi — tr. 84
+- [Bài 5] 1.1. Đỉnh nghĩa — tr. 86
+- [Bài 5] 1.2. Dịch tễ — tr. 86
+- [Bài 5] 1.3. Giải phẫu ứng dụng — tr. 86
+- [Bài 5] 1.4. Cơ chế tốn thương — tr. 88
+- [Bài 5] 2.1. Triệu chứng lâm sàng — tr. 88
+- [Bài 5] 2.2. Chấn đoán hình ảnh — tr. 88
+- [Bài 5] 2.3. Chụp cắt lớp vi tính — tr. 89
+- [Bài 5] 2.4. Tóm tắt chẩn đoán — tr. 89
+- [Bài 5] 3.1. Phân loại gãy LMC theo Evans — tr. 89
+- [Bài 5] 3.2. Theo OTA (Orthopaedic Trauma Âssociation) — tr. 90
+- [Bài 5] 4.1. Điều trị bảo tồn — tr. 91
+- [Bài 5] 4.2. Điều trị phẫu thuật — tr. 91
+- [Bài 5] 5.1. Kết hợp xương thất bại — tr. 95
+- [Bài 5] 5.2. Không liền xương — tr. 96
+- [Bài 5] 5.3. Xoay góc giải phẫu xương đùi — tr. 96
+- [Bài 5] 5.4. Một vài biến chứng khác — tr. 97
+- [Bài 5] 6. Câu 6: Đặc điểm giải phẫu khối liên nấu chuyển xương đùi — tr. 98
+- [Bài 5] 7. Câu 7: Đặc điểm phân loại gãy liên mấu chuyển theo Evans — tr. 99
+- [Bài 5] 8. Câu 8: Điều trị bảo tốn gãy liên mấu chuyển — tr. 99
+- [Bài 5] 10. Câu 10: Biển chứng phẫu thuật gãy liên mấu chuyển — tr. 99
+- [Bài 6] 1.1. Định nghĩa — tr. 102
+- [Bài 6] 1.2. Dịch tễ — tr. 102
+- [Bài 6] 1.3. Giải phẫu ứng dụng — tr. 102
+- [Bài 6] 1.4. Cơ chế chấn thương — tr. 104
+- [Bài 6] 2.1. Triệu chứng lâm sàng — tr. 104
+- [Bài 6] 2.2. Chẩn đoán hình ảnh — tr. 104
+- [Bài 6] 3.1. Phân độ gãy DMC Russell- Taylor — tr. 106
+- [Bài 6] 3.2. Phân độ gãy DMC Seinsheimer — tr. 106
+- [Bài 6] 3.3. Phân độ AO — tr. 107
+- [Bài 6] 4.1. Điều trị bi bảo tồn — tr. 108
+- [Bài 6] 4.2. Điều trị phẫu thuật — tr. 108
+- [Bài 6] 5.3. Xoay trục chỉ — tr. 112
+- [Bài 6] 5.6. Nhiễm khuẩn — tr. 112
+- [Bài 6] 6. Câu 6: Đặc điểm giải phẫu khối dưới mâu chuyển xương đùi — tr. 113
+- [Bài 6] 7. Câu 7: Đặc điểm phân loại gãy dưới mấu chuyển theo Seinsheimer — tr. 113
+- [Bài 6] 8. Câu 8: Điều trị bảo tồn gãy dưới mẩu chuyển — tr. 114
+- [Bài 6] 10. Câu 10. Phẫu thuật ít xâm lấn điều trị gãy kín dưới mấu chuyển — tr. 114
+- [Bài 7] 1. ĐẠI CƯƠNG __ — tr. 116
+- [Bài 7] 1.1. Dịch tễ — tr. 116
+- [Bài 7] 1.2. Giải phẫu ứng dụng — tr. 116
+- [Bài 7] 2.1. Triệu chứng lâm sàng — tr. 120
+- [Bài 7] 2.2. Chẩn đoán phân biệt — tr. 121
+- [Bài 7] 2.3. Chẩn đoán hình ảnh — tr. 121
+- [Bài 7] 3.1. Theo tổn thương xương — tr. 121
+- [Bài 7] 3.2. Theo tổn thương phần mềm: Kín và hở — tr. 124
+- [Bài 7] 3.3. Bảng phần loại theo AO — tr. 124
+- [Bài 7] 4.1. Sơ cứu, cấp cứu — tr. 125
+- [Bài 7] 4.2. Điều trị bảo tồn — tr. 126
+- [Bài 7] 5. _ j... —-——— fÄY THÂN XUŨNG ĐUI — tr. 133
+- [Bài 7] 6.1. Biến chứng — tr. 135
+- [Bài 7] 6.2. Di chứng — tr. 135
+- [Bài 7] 6. Các cơ tham gia động tác dạng đừi, chọn câu SAI: — tr. 136
+- [Bài 7] 7. Cơ tham gia động tác gấp đùi là cơ nào, chọn câu ĐÚNG nhất: — tr. 136
+- [Bài 8] 1.1. Dịch tễ — tr. 138
+- [Bài 8] 1.2. Giải phẫu ứng dụng — tr. 139
+- [Bài 8] 1.3. Cơ chế tổn thương — tr. 142
+- [Bài 8] 2.2. Các tốn thương liên quan — tr. 143
+- [Bài 8] 2.3. Chẩn đoán phân biệt — tr. 143
+- [Bài 8] 2.4. Chẩn đoán hình ảnh — tr. 143
+- [Bài 8] 3.1. Theo vỉ trí gãy — tr. 145
+- [Bài 8] 3.2. Phân loại Neer (1967) — tr. 145
+- [Bài 8] 3.3. Phân loại theo Seinsheimer (1980) — tr. 145
+- [Bài 8] 3.4. Phân loại theo AO — tr. 146
+- [Bài 8] 4.1. Nguyên tắc điều trị — tr. 148
+- [Bài 8] 4.2. Điều trị bảo tồn — tr. 148
+- [Bài 8] 4.3. Điều trị phẫu thuật — tr. 150
+- [Bài 8] 5.1. Biến chứng — tr. 154
+- [Bài 8] 7. Trục thân xương đùi hợp với trục thân xương chày 1 góc: — tr. 156
+- [Bài 8] 8. Trục cơ học chỉ đưới là đường nổi: — tr. 156
+- [Bài 9] 1.1. Dịch tế và cơ chế chấn thương — tr. 158
+- [Bài 9] 1.2. Giải phẫu ứng dụng — tr. 158
+- [Bài 9] 2.1. Triệu chứng lâm sàng — tr. 159
+- [Bài 9] 2.2. Chẩn đoán hình ảnh — tr. 159
+- [Bài 9] 4.1. Điều trị bảo tồn — tr. 161
+- [Bài 9] 4.2. Điều trị phẫu thuật — tr. 162
+- [Bài 9] 6. Thời gian bó bột trong điều trị bảo tổn gãy bánh chè thường là: — tr. 164
+- [Bài 9] 8. Lựa chọn điều trị trong trường hợp này nên là: — tr. 165
+- [Bài 9] 10. Các biến chứng có thể xảy ra bao gồm (chọn Đúng-Sai) — tr. 165
+- [Bài 10] 1. ĐẠI CƯƠNG ì — tr. 166
+- [Bài 10] 1.1. Dịch tế — tr. 166
+- [Bài 10] 1.2. Giải phẫu ứng dụng — tr. 167
+- [Bài 10] 2.1. Triệu chứng lâm sàng — tr. 167
+- [Bài 10] 2.2. Chẩn đoán hình ảnh — tr. 168
+- [Bài 10] 4.1. Điều trị ban đầu — tr. 170
+- [Bài 10] 4.2. Điều trị bảo tồn — tr. 171
+- [Bài 10] 4.3. Điều trị phẫu thuật — tr. 171
+- [Bài 11] 1.1. Dịch tế — tr. 174
+- [Bài 11] 1.2. Giải phẫu ứng dụng — tr. 174
+- [Bài 11] 1.3. Cơ chế tổn thương — tr. 175
+- [Bài 11] 2.1. Triệu chứng lâm sàng — tr. 176
+- [Bài 11] 2.2. Chẩn đoán hình ảnh — tr. 177
+- [Bài 11] 4.1. Bảo tồn — tr. 178
+- [Bài 11] 4.2. Phẫu thuật — tr. 179
+- [Bài 11] 4.3. Điều trị sau mổ — tr. 182
+- [Bài 11] 2. Trình bày các phân loại gãy mâm chày thường dùng? — tr. 183
+- [Bài 11] 3. Trình bày chỉ định, kỹ thuật điều trị bảo tôn gãy mâm chày? — tr. 183
+- [Bài 11] 4. Trình bày chỉ định, kỹ thuật phẫu thuật gãy mâm chày ngoài? — tr. 183
+- [Bài 11] 5. Trình bày chỉ định, kỹ thuật phẫu thuật gãy mâm chày trong? — tr. 183
+- [Bài 12] 1.1. Định nghĩa — tr. 185
+- [Bài 12] 1.2. Dịch tế — tr. 185
+- [Bài 12] 1.3. Giải phẫu ứng dụng — tr. 185
+- [Bài 12] 1.4. Cơ chế tổn thương — tr. 188
+- [Bài 12] 2.1. Triệu chứng lâm sàng — tr. 188
+- [Bài 12] 2.2. Chẩn đoán hình ảnh — tr. 189
+- [Bài 12] 2.3. Cận lâm sàng khác — tr. 189
+- [Bài 12] 2.4. Tóm tắt chẩn đoán — tr. 189
+- [Bài 12] 3. PHÂN LOẠI — tr. 190
+- [Bài 12] 3.1. Phân loại độ gãy xương theo AO — tr. 190
+- [Bài 12] 3.2. Phân loại gãy xương hở — tr. 190
+- [Bài 12] 4. ĐIÊU TRỊ — tr. 191
+- [Bài 12] 4.1. Điều trị bảo tổn — tr. 191
+- [Bài 12] 4.2. Điều trị phẫu thuật — tr. 191
+- [Bài 12] 4.3. Nguyên tắc điều trị với gãy hở cẳng chân — tr. 195
+- [Bài 12] 5.1. Biến chứng ngay — tr. 196
+- [Bài 12] 5.2. Biến chứng sớm — tr. 198
+- [Bài 12] 10. 10. Các biến chứng sau hay gặp khi gãy hai xương cảng chân, TRỪ: — tr. 200
+- [Bài 13] 2. Trình bày được các phân loại gãy mắt cả chân thường dùng — tr. 201
+- [Bài 13] 1.1. Dịch tễ — tr. 201
+- [Bài 13] 1.2. Giải phẫu ứng dụng — tr. 201
+- [Bài 13] 1.4. Cơ chế tổn thương — tr. 204
+- [Bài 13] 2.1. Triệu chứng lâm sàng — tr. 204
+- [Bài 13] 2.2. Chẩn đoán hình ảnh — tr. 205
+- [Bài 13] 3. PHẦN LO/¿ | — tr. 205
+- [Bài 13] 3.1. Phân loại Lauge-Hansen — tr. 205
+- [Bài 13] 34.2. Phân loại Danis-Weber — tr. 206
+- [Bài 13] 4.1. Điều trị bảo tồn — tr. 207
+- [Bài 13] 4.2. Điều trị phẫu thuật — tr. 207
+- [Bài 13] 11. Trình bày giải phẫu mắt cá chân và liên quan? — tr. 211
+- [Bài 13] 12. Trình bày chỉ định và kỹ thuật điều trị bảo tồn gãy mắt cá chân? — tr. 211
+- [Bài 14] 1. Trình bày được chẩn đoán và các chỉ định điều trị gãy xương sên — tr. 214
+- [Bài 14] 1.1. Dịch tế học — tr. 214
+- [Bài 14] 1.2. Giải phẫu — tr. 214
+- [Bài 14] 1.3. Cơ chế chấn thương — tr. 216
+- [Bài 14] 2.1. Triệu chứng lâm sàng — tr. 217
+- [Bài 14] 2.2. Chấn đoán hình ảnh — tr. 217
+- [Bài 14] 2.4. Tóm tắt chẩn đoán — tr. 219
+- [Bài 14] 3. PHẦN LƠẠI — tr. 219
+- [Bài 14] 3.1. Phân loại theo giải phẫu — tr. 219
+- [Bài 14] 3.2. Phân loại Hawkins cho gãy cổ xương sên — tr. 219
+- [Bài 14] 3.3. Phân loại gãy thân xương sên theo Sneppen (1977) — tr. 220
+- [Bài 14] 4.1. Nguyên tắc điều trị — tr. 220
+- [Bài 14] 4.2. Điều trị bảo tồn — tr. 220
+- [Bài 14] 4.3. Điều trị phẫu thuật — tr. 221
+- [Bài 14] 4.3. Chăm sóc sau mổ — tr. 223
+- [Bài 14] 5.1. Nhiễm trùng — tr. 224
+- [Bài 14] 5.2. Hoại tử xương sên — tr. 224
+- [Bài 14] 5.3. Viêm xương khớp sau chấn thương — tr. 225
+- [Bài 14] 5.4. Chậm liền xương và không liền xương — tr. 225
+- [Bài 14] 5.5. Liền lệch — tr. 225
+- [Bài 14] 5.6. Kẹt các gân gấp vào ổ qãy — tr. 225
+- [Bài 14] 5.7. Hội chứng ống cổ chân — tr. 225
+- [Bài 14] 1. Phân loại theo giải phẫu gãy xương sên gốm, trừ: — tr. 227
+- [Bài 14] 2. Chấn đoán gãy xương sên không dựa vào: — tr. 227
+- [Bài 14] 3. Điều trị gãy kín cổ xương sên di lệch nhiều là: — tr. 227
+- [Bài 14] 4. Điều trị gãy thân xương sên có thể là, trừ: — tr. 227
+- [Bài 15] 1. Trình bày được chân đoán gãy xương gót — tr. 229
+- [Bài 15] 1.1. Dịch tế — tr. 229
+- [Bài 15] 1.2. Giải phẫu ứng dụng — tr. 229
+- [Bài 15] 1.3. Cơ chế chấn thương — tr. 230
+- [Bài 15] 2.1. Triệu chứng lâm sàng — tr. 230
+- [Bài 15] 2.2. Chẩn đoán hình ảnh — tr. 231
+- [Bài 15] 2.4. Tóm tắt chẩn đoán — tr. 233
+- [Bài 15] 3.1. Gãy ngoài khớp — tr. 233
+- [Bài 15] 3.2. Gãy nội khớp — tr. 235
+- [Bài 15] 4. ĐIÊU TRỊ — tr. 237
+- [Bài 15] 4.1. Điều trị bảo tồn — tr. 237
+- [Bài 15] 4.2. Điều trị phẫu thuật — tr. 237
+- [Bài 15] 5.1. Toác vết mổ — tr. 241
+- [Bài 15] 5.2. Viêm xương gót — tr. 241
+- [Bài 15] 5.3. Viêm khớp sau chấn thương (khớp sên-gót hoặc gót-hộp) — tr. 241
+- [Bài 15] 5.4. Tăng bể rộng gót — tr. 241
+- [Bài 15] 5.5. Cứng khớp sên-gót — tr. 241
+- [Bài 15] 5.7. Tổn thương thần kinh bắp chân (thần kinh Sural) — tr. 241
+- [Bài 15] 5.8. Đau mạn tính — tr. 241
+- [Bài 15] 5.9. Loạn dưỡng phản xạ giao cảm — tr. 241
+- [Bài 16] 2.1. Thăm khám và chẩn đoán — tr. 243
+- [Bài 16] 2.1. Thăm khám và chấn đoán — tr. 245
+- [Bài 16] 2.2. Một số dâu hiệu trên phim X-quang — tr. 246
+- [Bài 16] 3.1. Gãy bong mảnh xương (alvusion) — tr. 248
+- [Bài 16] 3.2. Gãy lồi củ xương thuyền — tr. 248
+- [Bài 16] 3.3. Gãy thân xương thuyền — tr. 248
+- [Bài 16] 3.5. Chăm sóc sau mổ — tr. 251
+- [Bài 16] 3.6. Biến chứng — tr. 251
+- [Bài 16] 3.7. Trật xương thuyền — tr. 251
+- [Bài 16] 4.1. Phân loại gãy xương hộp — tr. 252
+- [Bài 16] 4.2. Chẩn đoán — tr. 252
+- [Bài 16] 4.3. Điều trị gãy xương hộp — tr. 252
+- [Bài 16] 5.1. Điều trị — tr. 255
+- [Bài 16] 5.2. Kỹ thuật mổ nắn chỉnh cổ định khớp Lisfranc — tr. 255
+- [Bài 16] 5.3. Điểu trị sau mổ — tr. 258
+- [Bài 16] 6.1. Điều trị — tr. 258
+- [Bài 16] 7. BIÉN CHỨNG CỦA TỒN THƯƠNG KHÓI BÀN CHÂN GIỮA —_ — tr. 259
+- [Bài 16] 3. Các cơ gian côt — tr. 259
+- [Bài 16] 4. Khu giữa: — tr. 259
+- [Bài 17] 2. Trình bày chẩn đoán và nguyên tắc điều trị gãy xương thuyền? — tr. 260
+- [Bài 17] 3. Trình bày chẩn đoán và nguyên tắc điều trị gãy xương hộp? — tr. 260
+- [Bài 17] 4. Trình bày chẩn đoán và nguyên tắc điều trị trật khớp Lisfranc? — tr. 260
+- [Bài 17] 5. Trình bày chẩn đoán và nguyên tắc điều trị trật khớp Chopart? — tr. 260
+- [Bài 17] 8. Bó bột — tr. 260
+- [Bài 17] 7. Chỉ định phẫu thuật gãy xương hộp, TRỪ — tr. 260
+- [Bài 17] 8. Các yếu tổ giúp duy trì sự vững khớp Lisfranc, TRỪ: — tr. 260
+- [Bài 17] 9. Các nguyên tắc phẫu thuật phục hồi khớp Chopart, TRỪ: — tr. 260
+- [Bài 17] 17.2. Thăm khám và chẩn đoán — tr. 262
+- [Bài 17] 3.1. Phân loại — tr. 264
+- [Bài 17] 3.2. Điều trị — tr. 265
+- [Bài 17] 4.1. Điều trị — tr. 268
+- [Bài 17] 5.1. Điều trị bảo tồn — tr. 270
+- [Bài 17] 6. GÃY XƯƠNG, TRẠT KHỚP XƯƠNG ĐÓT NGÓN CHÂN — tr. 271
+- [Bài 17] 6.1. Trật khớp đốt-bàn ngón I — tr. 271
+- [Bài 17] 6.2. Trật khớp liên đốt ngón ! — tr. 272
+- [Bài 17] 6.3. Gãy các xương ngón chân — tr. 273
+- [Bài 17] 7.1. Điều trị — tr. 275
+- [Bài 17] 7.2. Kỹ thuật mổ lấy bỏ xương vừng — tr. 275
+- [Bài 17] 7.3. Chăm sóc sau mổ — tr. 276
+- [Bài 17] 2. Trình bày chẩn đoán và nguyên tắc điều trị gãy xương bàn ngón l? — tr. 276
+- [Bài 17] 3. Trình bày chẩn đoán và nguyên tắc điều trị gãy xương bàn ngón V? — tr. 276
+- [Bài 17] 7.7. Về điều trị gãy nền xương đốt bàn ngón V, chọn sai: — tr. 276
